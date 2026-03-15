@@ -1,0 +1,80 @@
+/* ====================================
+   PAGINATION COMPONENT
+   ==================================== */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.pagination a,
+.pagination span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    color: var(--text-color);
+    transition: var(--transition);
+    font-size: 0.95rem;
+}
+
+.pagination a:hover {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.pagination .active span {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.pagination .disabled span {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background-color: #f5f5f5;
+}
+
+.pagination-prev a,
+.pagination-next a {
+    padding: 0 1rem;
+}
+
+.pagination-prev i,
+.pagination-next i {
+    font-size: 0.8rem;
+}
+
+.pagination-sm a,
+.pagination-sm span {
+    min-width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+}
+
+.pagination-lg a,
+.pagination-lg span {
+    min-width: 48px;
+    height: 48px;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .pagination {
+        gap: 0.25rem;
+    }
+    
+    .pagination a,
+    .pagination span {
+        min-width: 36px;
+        height: 36px;
+        font-size: 0.85rem;
+    }
+}
